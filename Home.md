@@ -1,6 +1,12 @@
-1、RecycleView
-https://www.cnblogs.com/it-tsz/p/11371336.html
-2、android动画
+
+
+
+
+
+
+1. RecycleView
+ https://www.cnblogs.com/it-tsz/p/11371336.html1. 
+2. android动画
 https://blog.csdn.net/qq475703980/article/details/93243968
 3、线程池
 https://www.jianshu.com/p/7b2da1d94b42
