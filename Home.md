@@ -5,7 +5,7 @@
 3. 线程池
 > https://www.jianshu.com/p/7b2da1d94b42
 4. fragment通信（包括framgent与activity以及fragment之间）
-> https://www.jianshu.com/p/825eb1f98c19
+> https://www.jianshu.com/p/825eb1f98c19       
 > https://blog.csdn.net/xjh_shin/article/details/79156353
 5. greenDao
 > https://www.jianshu.com/p/967d402d411d
